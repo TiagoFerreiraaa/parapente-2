@@ -36,7 +36,11 @@
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.14.2"
+
   },
+  "overrides": {
+  "websocket-driver": "^0.8.3"
+},
   "devDependencies": {
     "@angular-devkit/build-angular": "^17.0.0",
     "@angular-eslint/builder": "^17.0.0",
